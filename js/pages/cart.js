@@ -84,7 +84,7 @@
 
   /* رسالة واتساب بنفس الشكل المطلوب */
   function message() {
-    var L = ["Istudy ---------الطاولة: " + ar(table) + " ----------"];
+    var L = ["I study ---------الطاولة: " + ar(table) + " ----------"];
     UI.Cart.list().forEach(function (it) {
       L.push("الطلب : " + (it.name_ar || it.name));
       L.push("العدد : " + ar(it.qty));

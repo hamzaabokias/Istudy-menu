@@ -5,8 +5,8 @@
   // دالة فورية التنفيذ لعزل المتغيرات وعدم تلويث النطاق العام
   var CFG = window.CFG || {}; // إعدادات الموقع العامة أو كائن فارغ إذا لم تكن معرفة
   var I = window.i18n; // مرجع لأداة الترجمة وتعدد اللغات
-  var K = { favs: "istudy_favs", cart: "istudy_cart" }; // مفتاح التخزين المحلي للمفضلة
-  var BRAND = CFG.brand || "Istudy"; // اسم العلامة التجارية من الإعدادات أو القيمة الافتراضية
+  var K = { favs: "I study_favs", cart: "I study_cart" }; // مفتاح التخزين المحلي للمفضلة
+  var BRAND = CFG.brand || "I study"; // اسم العلامة التجارية من الإعدادات أو القيمة الافتراضية
 
   /* ---------- أدوات ---------- */
   function qa(sel, root) {
@@ -422,7 +422,7 @@
 
   function brandMarkHtml() {
     var m = window.LOGO ? window.LOGO.mark("h" + Math.random().toString(36).slice(2, 6)) : "";
-    return m + '<span class="brand-name"><i>I</i>study</span>';
+    return m + '<span class="brand-name"><i>I </i>study</span>';
   }
   var CARTLINK = '<a class="btn-ico nav-cart@" href="./cart.html" data-i18n-aria="order"><i class="fa-solid fa-cart-shopping"></i><span class="badge" data-cart-count>0</span></a>';
 
@@ -522,7 +522,8 @@
     f.innerHTML =
       '<div class="wrap foot">' +
       '<div class="foot-logo"><div class="foot-logo-bg">' +
-      logo +
+      // ضع مسار الصورة هنا داخل src بدل المسار الوهمي
+      '<img src="../images/logo.jpg" alt="Logo" class="foot-logo-img" />' +
       "</div></div>" +
       '<div class="foot-col"><h4 data-i18n="quickLinks"></h4><div class="foot-links">' +
       q
@@ -537,8 +538,8 @@
       '<a data-fb href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></div></div>' +
       '<div class="foot-quote"><p data-i18n="goodMood"></p>' +
       cup +
-      "</div></div>"
-    }
+      "</div></div>";
+  }
 
   /* ---------- ظهور ناعم ---------- */
   var io =

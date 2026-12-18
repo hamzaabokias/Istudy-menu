@@ -1,12 +1,12 @@
 (function () {
   var CFG = window.CFG || {};
-  var KEY = "istudy_lang";
+  var KEY = "I study_lang";
 
   var dict = {
     en: {
       home: "Home",
-      heroName: "Istudy Café",
-      heroTag: "Good Coffee .. Better Mood",
+      heroName: "I study Café",
+      heroTag: "Focus calmly, execute powerfully",
       exploreMore: "Explore More",
       quickLinks: "Quick Links",
       facebook: "Facebook",
@@ -16,7 +16,7 @@
       cartAdded: "Added to your order",
       eventsSub: "More than a café .. a place for events",
       visitHours: "Opening hours",
-      goodMood: "Good Coffee .. Better Mood",
+      goodMood: "Focus calmly, execute powerfully",
       menu: "Menu",
       location: "Location",
       contact: "Contact",
@@ -94,7 +94,6 @@
       followUs: "Follow us",
       errMessage: "Please write a message.",
 
-
       visitTitle: "Visit Us",
       visitSub: "We'd love to see you.",
       address: "Address",
@@ -109,13 +108,13 @@
       favEmptyText: "Tap the heart on any item to save it here.",
 
       footerDesc: "Crafted coffee & warm moments every single day.",
-      footerTags: "ISTUDY • TARTUS, SYRIA • FOCUS • LEARN • ACHIEVE",
-      footerCopy: "© 2026 Istudy Café. All rights reserved.",
+      footerTags: "I study • TARTUS, SYRIA • FOCUS • LEARN • ACHIEVE",
+      footerCopy: "© 2026 I study Café. All rights reserved.",
     },
     ar: {
       home: "الرئيسية",
-      heroName: "Istudy Café",
-      heroTag: "قهوة جيدة .. مزاج أجمل",
+      heroName: "I study Café",
+      heroTag: "ركّز بهدوء وأنجز بقوة",
       exploreMore: "اكتشف المزيد",
       quickLinks: "روابط سريعة",
       facebook: "فيسبوك",
@@ -125,7 +124,7 @@
       cartAdded: "تمت الإضافة للطلب",
       eventsSub: "أكتر من مقهى .. مكان للفعاليات",
       visitHours: "ساعات الدوام",
-      goodMood: "قهوة جيدة .. مزاج أجمل",
+      goodMood: "ركّز بهدوء وأنجز بقوة",
       menu: "القائمة",
       location: "الموقع",
       contact: "تواصل معنا",
@@ -203,7 +202,6 @@
       followUs: "تابعنا",
       errMessage: "اكتب رسالتك لو سمحت.",
 
-
       visitTitle: "زورونا",
       visitSub: "منحب نشوفك عنا.",
       address: "العنوان",
@@ -218,8 +216,8 @@
       favEmptyText: "اضغط على القلب بأي منتج لتحفظه هون.",
 
       footerDesc: "قهوة مختصة ولحظات دافئة كل يوم.",
-      footerTags: "ISTUDY • طرطوس، سوريا • FOCUS • LEARN • ACHIEVE",
-      footerCopy: "© 2026 Istudy Café. جميع الحقوق محفوظة.",
+      footerTags: "I study • طرطوس، سوريا • FOCUS • LEARN • ACHIEVE",
+      footerCopy: "© 2026 I study Café. جميع الحقوق محفوظة.",
     },
   };
 
@@ -277,7 +275,12 @@
     location.reload();
   }
 
-  function set(l){try{localStorage.setItem(KEY,l);}catch(e){} location.reload();}
+  function set(l) {
+    try {
+      localStorage.setItem(KEY, l);
+    } catch (e) {}
+    location.reload();
+  }
   window.i18n = { set: set, lang: lang, t: t, pick: pick, cfgText: cfgText, apply: apply, toggle: toggle };
   apply(document);
 })();
